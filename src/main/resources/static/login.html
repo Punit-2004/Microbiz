@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor Login</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <!-- 3D Background Container -->
+    <div id="vanta-bg"></div>
+
+    <div class="lang-container">
+        <select class="lang-selector">
+            <option value="en">English (EN)</option>
+            <option value="hi">हिन्दी (HI)</option>
+            <option value="pa">ਪੰਜਾਬੀ (PA)</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <div class="login-box">
+            <h2 data-i18n="login_title">Vendor Portal</h2>
+            <p class="subtitle" data-i18n="login_subtitle">Login to manage your store</p>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label data-i18n="email_label">Email</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="password" required>
+                    <label data-i18n="password_label">Password</label>
+                </div>
+
+                <button type="submit" data-i18n="login_btn">Login</button>
+
+                <p class="register-link">
+                    <span data-i18n="no_account">Don't have an account?</span>
+                    <a href="/register.html" data-i18n="register_link">Register</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <script src="/js/translations.js"></script>
+    <script src="/js/login.js"></script>
+</body>
+
+</html>
